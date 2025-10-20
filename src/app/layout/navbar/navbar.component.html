@@ -9,8 +9,8 @@
 
       <!-- Links -->
       <div class="hidden md:flex items-center space-x-8">
-        <a routerLink="/" routerLinkActive="text-blue-600 font-semibold" class="text-gray-700 hover:text-blue-600">Home</a>
-        <a routerLink="/about" routerLinkActive="text-blue-600 font-semibold" class="text-gray-700 hover:text-blue-600">About</a>
+        <a [routerLink]="appRoutes.HOME" routerLinkActive="text-blue-600 font-semibold" class="text-gray-700 hover:text-blue-600">Home</a>
+        <a [routerLink]="appRoutes.EVENTS" routerLinkActive="text-blue-600 font-semibold" class="text-gray-700 hover:text-blue-600">Events</a>
         <a routerLink="/dashboard" routerLinkActive="text-blue-600 font-semibold" class="text-gray-700 hover:text-blue-600">Dashboard</a>
       </div>
 

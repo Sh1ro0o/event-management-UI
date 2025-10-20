@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { RouterModule } from '@angular/router';
+import { APP_ROUTES } from '../../../routes/ROUTES';
 
 @Component({
   selector: 'app-navbar',
@@ -9,6 +10,7 @@ import { RouterModule } from '@angular/router';
 })
 export class NavbarComponent {
   isMenuOpen = false;
+  appRoutes = APP_ROUTES;
 
   toggleMenu() {
     this.isMenuOpen = !this.isMenuOpen;
